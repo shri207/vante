@@ -1,0 +1,311 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>VANTA | After dark, you.</title>
+  <link rel="stylesheet" href="/style.css" />
+</head>
+<body>
+  <!-- Loader -->
+  <div id="loader" class="loader">
+    <div class="loader-content">
+      <h2 class="serif title-md">VANTA</h2>
+    </div>
+  </div>
+  
+  <!-- Navigation -->
+  <nav id="navbar" class="flex justify-between items-center">
+    <div class="logo">
+      <a href="#"><h2 class="serif">VANTA</h2></a>
+    </div>
+    <div class="nav-links flex items-center">
+      <a href="#shop" class="nav-link">Shop</a>
+      <a href="#nocturne" class="nav-link">Nocturne</a>
+      <a href="#house" class="nav-link">The House</a>
+      <a href="#journal" class="nav-link">Journal</a>
+    </div>
+    <div class="cart-btn">
+      <button id="cartToggle" class="nav-link">CART (<span id="navCartCount">0</span>)</button>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <section class="hero" id="hero">
+    <div class="hero-img-container">
+      <img src="/1.png" alt="VANTA NOCTURNE" class="hero-img" id="heroImage" />
+    </div>
+    <div class="hero-content flex flex-col items-center">
+      <h1 class="title-xl reveal-up">VANTA</h1>
+      <h2 class="title-md serif reveal-up" style="transition-delay: 0.2s">NOCTURNE</h2>
+      <p class="text-sm reveal-up" style="transition-delay: 0.4s; margin-top: var(--spacing-sm);">Eau de Parfum</p>
+      
+      <p class="title-md serif reveal-up" style="transition-delay: 0.6s; margin-top: var(--spacing-lg);">AFTER DARK, YOU.</p>
+      
+      <div class="actions reveal-up" style="transition-delay: 0.8s">
+        <a href="#shop" class="btn btn-primary">DISCOVER NOCTURNE</a>
+        <a href="#shop" class="btn btn-secondary">SHOP FRAGRANCE</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Introduction -->
+  <section class="container py-xxl text-center">
+    <div class="intro reveal-up">
+      <h3 class="title-md serif">A FRAGRANCE<br>FOR THE HOURS<br>BETWEEN LIGHT<br>AND DARK.</h3>
+      <p class="accent-italic text-muted" style="font-size: 1.5rem; margin-top: var(--spacing-md);">Some nights deserve a signature.</p>
+      <p class="text-muted" style="margin-top: var(--spacing-md);">VANTA NOCTURNE is a deep, sophisticated fragrance created around contrast — dark fruit, warm spice, sensual florals and lingering woods.</p>
+    </div>
+  </section>
+
+  <!-- Product Feature -->
+  <section id="shop" class="container py-xl">
+    <div class="product-feature">
+      <div class="product-image reveal-up">
+        <img src="/2.png" alt="VANTA NOCTURNE Bottle" />
+      </div>
+      <div class="product-info reveal-up">
+        <h2 class="title-lg">VANTA NOCTURNE</h2>
+        <p class="text-sm text-muted">Eau de Parfum</p>
+        <p class="serif text-muted">50 ML / 1.69 FL.OZ</p>
+        <p class="price">₹1,999</p>
+        <p style="max-width: 400px; margin-top: var(--spacing-sm);">A magnetic composition of black cherry, saffron, dark rose, amber, vanilla and oud.</p>
+        
+        <div class="flex gap-md" style="margin-top: var(--spacing-md); gap: var(--spacing-md);">
+          <button class="btn btn-primary" id="addToCartBtn">ADD TO CART</button>
+          <a href="#notes" class="btn btn-secondary">DISCOVER THE SCENT</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Scent Notes -->
+  <section id="notes" class="container py-xl">
+    <div class="text-center reveal-up">
+      <h2 class="title-md">THE NOTES</h2>
+    </div>
+    
+    <div class="notes-grid">
+      <!-- 01 -->
+      <div class="note-card reveal-up" style="transition-delay: 0.1s">
+        <img src="/3.png" alt="Black Cherry" class="note-card-img" />
+        <div class="note-card-content">
+          <p class="text-sm text-muted">01</p>
+          <h3 class="serif">BLACK CHERRY</h3>
+          <p class="text-muted text-sm">Dark. Juicy. Addictive.</p>
+        </div>
+      </div>
+      <!-- 02 -->
+      <div class="note-card reveal-up" style="transition-delay: 0.2s">
+        <img src="/4.png" alt="Saffron" class="note-card-img" />
+        <div class="note-card-content">
+          <p class="text-sm text-muted">02</p>
+          <h3 class="serif">SAFFRON</h3>
+          <p class="text-muted text-sm">Warm. Spiced. Rare.</p>
+        </div>
+      </div>
+      <!-- 03 -->
+      <div class="note-card reveal-up" style="transition-delay: 0.3s">
+        <img src="/5.png" alt="Dark Rose" class="note-card-img" />
+        <div class="note-card-content">
+          <p class="text-sm text-muted">03</p>
+          <h3 class="serif">DARK ROSE</h3>
+          <p class="text-muted text-sm">Velvet. Floral. Mysterious.</p>
+        </div>
+      </div>
+      <!-- 04 -->
+      <div class="note-card reveal-up" style="transition-delay: 0.4s">
+        <img src="/6.png" alt="Amber" class="note-card-img" />
+        <div class="note-card-content">
+          <p class="text-sm text-muted">04</p>
+          <h3 class="serif">AMBER</h3>
+          <p class="text-muted text-sm">Warm. Golden. Sensual.</p>
+        </div>
+      </div>
+      <!-- 05 -->
+      <div class="note-card reveal-up" style="transition-delay: 0.5s">
+        <img src="/3.png" alt="Vanilla" class="note-card-img" />
+        <div class="note-card-content">
+          <p class="text-sm text-muted">05</p>
+          <h3 class="serif">VANILLA</h3>
+          <p class="text-muted text-sm">Soft. Creamy. Addictive.</p>
+        </div>
+      </div>
+      <!-- 06 -->
+      <div class="note-card reveal-up" style="transition-delay: 0.6s">
+        <img src="/4.png" alt="Oud" class="note-card-img" />
+        <div class="note-card-content">
+          <p class="text-sm text-muted">06</p>
+          <h3 class="serif">OUD</h3>
+          <p class="text-muted text-sm">Deep. Smoky. Lasting.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Scent Journey -->
+  <section class="py-xl reveal-up">
+    <div class="container text-center" style="margin-bottom: var(--spacing-xl);">
+      <h2 class="title-md">THE SCENT JOURNEY</h2>
+    </div>
+    
+    <!-- Desktop Horizontal Scroll -->
+    <div class="journey-container" id="journeyContainer">
+      <div class="journey-sticky">
+        <div class="journey-scroll" id="journeyScroll">
+          <div class="journey-step">
+            <p class="text-sm text-muted">01 — FIRST IMPRESSION</p>
+            <h3 class="title-md serif">Black Cherry · Saffron</h3>
+            <p>Dark fruit meets warm spice.</p>
+          </div>
+          <div class="journey-step">
+            <p class="text-sm text-muted">02 — THE HEART</p>
+            <h3 class="title-md serif">Dark Rose · Amber</h3>
+            <p>Velvet florals unfold into warmth.</p>
+          </div>
+          <div class="journey-step">
+            <p class="text-sm text-muted">03 — THE TRACE</p>
+            <h3 class="title-md serif">Vanilla · Oud</h3>
+            <p>A deep, sensual finish that lingers.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+    
+    <!-- Mobile Vertical Layout -->
+    <div class="container journey-mobile">
+      <div class="text-center">
+        <p class="text-sm text-muted">01 — FIRST IMPRESSION</p>
+        <h3 class="title-md serif">Black Cherry · Saffron</h3>
+        <p>Dark fruit meets warm spice.</p>
+      </div>
+      <div class="text-center">
+        <p class="text-sm text-muted">02 — THE HEART</p>
+        <h3 class="title-md serif">Dark Rose · Amber</h3>
+        <p>Velvet florals unfold into warmth.</p>
+      </div>
+      <div class="text-center">
+        <p class="text-sm text-muted">03 — THE TRACE</p>
+        <h3 class="title-md serif">Vanilla · Oud</h3>
+        <p>A deep, sensual finish that lingers.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Cinematic Campaign Section -->
+  <section class="container py-xxl">
+    <div class="text-center reveal-up" style="margin-bottom: var(--spacing-xl);">
+      <h2 class="title-lg serif" style="line-height: 1;">AFTER DARK,<br>YOU.</h2>
+    </div>
+    
+    <div class="gallery">
+      <div class="gallery-img-1 reveal-up" style="transition-delay: 0.1s">
+        <img src="/5.png" alt="Campaign Visual 1" />
+      </div>
+      <div class="gallery-img-2 reveal-up" style="transition-delay: 0.3s">
+        <img src="/2.png" alt="Campaign Visual 2" />
+      </div>
+      <div class="gallery-img-3 reveal-up" style="transition-delay: 0.2s">
+        <img src="/6.png" alt="Campaign Visual 3" />
+      </div>
+      <div class="gallery-img-4 reveal-up" style="transition-delay: 0.4s">
+        <img src="/4.png" alt="Campaign Visual 4" />
+      </div>
+    </div>
+  </section>
+
+  <!-- Brand Philosophy -->
+  <section class="py-xxl text-center" style="background-color: var(--color-obsidian); padding-top: 15rem; padding-bottom: 15rem;">
+    <div class="container reveal-up">
+      <h2 class="title-xl">VANTA</h2>
+      <h3 class="title-md serif" style="margin: var(--spacing-lg) 0; line-height: 1.2;">WE DON'T MAKE<br>FRAGRANCES FOR<br>EVERYONE.</h3>
+      <p class="text-muted" style="max-width: 500px; margin: 0 auto; font-size: 1.1rem;">VANTA exists for the moments after the noise fades — when the city slows down, the lights become softer, and presence says more than words.</p>
+    </div>
+  </section>
+
+  <!-- Final CTA -->
+  <section class="final-cta">
+    <img src="/1.png" alt="Vanta Final" class="final-img" />
+    <div class="container text-center reveal-up">
+      <h2 class="title-xl serif" style="line-height: 1; margin-bottom: var(--spacing-md);">LEAVE<br>A TRACE.</h2>
+      <h3 class="title-md" style="letter-spacing: 0.2em;">VANTA NOCTURNE</h3>
+      <p class="text-sm text-muted" style="margin-bottom: var(--spacing-lg);">Eau de Parfum</p>
+      <a href="#shop" class="btn btn-primary">SHOP NOCTURNE</a>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <h2 class="title-md">VANTA</h2>
+          <p class="accent-italic text-muted" style="font-size: 1.2rem; margin-top: var(--spacing-sm);">After dark, you.</p>
+        </div>
+        <div class="footer-links">
+          <ul>
+            <li><a href="#shop" class="nav-link">Shop</a></li>
+            <li><a href="#nocturne" class="nav-link">Nocturne</a></li>
+            <li><a href="#house" class="nav-link">The House</a></li>
+            <li><a href="#journal" class="nav-link">Journal</a></li>
+          </ul>
+        </div>
+        <div class="footer-links">
+          <ul>
+            <li><a href="#" class="nav-link">Instagram</a></li>
+            <li style="margin-top: var(--spacing-md);"><a href="#" class="nav-link text-muted">Contact</a></li>
+            <li><a href="#" class="nav-link text-muted">Shipping</a></li>
+            <li><a href="#" class="nav-link text-muted">Returns</a></li>
+            <li><a href="#" class="nav-link text-muted">Privacy</a></li>
+          </ul>
+        </div>
+      </div>
+      
+      <div class="footer-bottom text-muted text-sm">
+        <p>© 2026 VANTA</p>
+        <p class="signature" style="font-size: 1.2rem; border-bottom: 1px solid var(--color-silver); padding-bottom: 2px;">CREATED BY VYRO</p>
+      </div>
+      <p class="text-center text-muted" style="font-size: 0.7rem; margin-top: var(--spacing-md);">An independent creative direction experiment.</p>
+    </div>
+  </footer>
+
+  <!-- Slide-out Cart -->
+  <div class="cart-overlay" id="cartOverlay"></div>
+  <div class="cart-drawer" id="cartDrawer">
+    <div class="cart-header">
+      <h2 class="serif" style="font-size: 1.5rem;">YOUR CART</h2>
+      <button id="closeCartBtn" class="text-muted" style="font-size: 1.5rem;">&times;</button>
+    </div>
+    
+    <div class="cart-items" id="cartItems">
+      <p class="text-muted text-center" style="margin-top: var(--spacing-lg);" id="emptyCartMsg">Your cart is empty.</p>
+      
+      <div class="cart-item" id="cartItemPlaceholder" style="display: none;">
+        <img src="/2.png" alt="VANTA NOCTURNE" class="cart-item-img" />
+        <div class="flex flex-col justify-center" style="width: 100%;">
+          <h4 class="serif">VANTA NOCTURNE</h4>
+          <p class="text-sm text-muted">50 ML</p>
+          <div class="flex items-center justify-between" style="margin-top: var(--spacing-sm);">
+            <div class="flex items-center" style="gap: var(--spacing-sm);">
+              <button class="text-muted qty-btn" id="qtyMinus">-</button>
+              <span id="cartQty">1</span>
+              <button class="text-muted qty-btn" id="qtyPlus">+</button>
+            </div>
+            <p class="price" style="font-size: 1rem;">₹1,999</p>
+          </div>
+        </div>
+      </div>
+    </div>
+    
+    <div class="cart-footer">
+      <div class="cart-total">
+        <span>SUBTOTAL</span>
+        <span id="cartTotal">₹0</span>
+      </div>
+      <button class="btn btn-primary" style="width: 100%; text-align: center;">CHECKOUT</button>
+    </div>
+  </div>
+
+  <script type="module" src="/main.js"></script>
+</body>
+</html>
